@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f3ef">
+  <meta name="description" content="032 Dreamers — video made with feeling, and a clothing label in the making.">
+  <title>032 Dreamers — Create without limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <div class="site-loader" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-mark">
+        <img src="assets/logo.jpg" alt="">
+      </div>
+      <span class="loader-line"></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="032 Dreamers home">
+      <img src="assets/logo.jpg" alt="032 Dreamers">
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#film">Film</a>
+      <a href="#clothing">Clothing</a>
+      <a class="nav-book" href="#booking">Book a shoot <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Independent creative studio · Est. 2024</p>
+        <h1 id="hero-title">Make it<br><span>mean</span> something.</h1>
+        <p class="hero-description">We capture the feeling, not just the frame. 032 Dreamers is a video studio and a clothing label built for people with a story to tell.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#booking">Book a videographer <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#clothing">Explore the label <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="032 Dreamers logo artwork">
+        <div class="art-corner art-corner-top" aria-hidden="true"></div>
+        <img src="assets/logo.jpg" alt="032 Dreamers logo">
+        <span class="art-caption">DREAM IN MOTION — 032</span>
+        <div class="art-corner art-corner-bottom" aria-hidden="true"></div>
+      </div>
+      <span class="hero-index" aria-hidden="true">01 / 03</span>
+    </section>
+
+    <section class="intro-strip" aria-label="About 032 Dreamers">
+      <span>GOOD STORIES STAY WITH YOU</span>
+      <span class="strip-star" aria-hidden="true">✳</span>
+      <span>MADE TO BE REMEMBERED</span>
+      <span class="strip-star" aria-hidden="true">✳</span>
+      <span>032 DREAMERS</span>
+    </section>
+
+    <section id="film" class="film-section section-wrap">
+      <div class="section-heading">
+        <p class="eyebrow">01 — The film studio</p>
+        <h2>Real moments.<br><span>Real feeling.</span></h2>
+      </div>
+      <div class="film-details">
+        <p>From the quiet in-between to the biggest day of your life, we make films that feel like you. Tell us what you're dreaming up.</p>
+        <a class="circle-link" href="#booking" aria-label="Book a videographer">↘</a>
+      </div>
+      <div class="service-list">
+        <div><span>01</span><h3>Weddings &amp; celebrations</h3><span class="service-arrow">↗</span></div>
+        <div><span>02</span><h3>Events &amp; live moments</h3><span class="service-arrow">↗</span></div>
+        <div><span>03</span><h3>Portraits &amp; personal stories</h3><span class="service-arrow">↗</span></div>
+        <div><span>04</span><h3>Creative projects</h3><span class="service-arrow">↗</span></div>
+      </div>
+    </section>
+
+    <section id="booking" class="booking-section">
+      <div class="booking-inner section-wrap">
+        <div class="booking-intro">
+          <p class="eyebrow">02 — Let's make something</p>
+          <h2>Your story<br>starts <span>here.</span></h2>
+          <p>Share a few details to start your booking request.</p>
+          <div class="videographer-contact">
+            <p class="contact-label">Your videographer</p>
+            <h3>Maltino</h3>
+            <a href="tel:+254711765508">Call 0711 765 508</a>
+            <a href="https://wa.me/254711765508" target="_blank" rel="noopener noreferrer">WhatsApp Maltino <span aria-hidden="true">↗</span></a>
+            <a href="https://instagram.com/nvm.osama_" target="_blank" rel="noopener noreferrer">Instagram @nvm.osama_ <span aria-hidden="true">↗</span></a>
+          </div>
+          <img class="booking-mark" src="assets/logo.jpg" alt="" aria-hidden="true">
+        </div>
+        <form id="booking-form" class="booking-form">
+          <div class="form-row">
+            <label for="name">Your name <span>*</span></label>
+            <input id="name" name="name" type="text" placeholder="How should we call you?" autocomplete="name" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Email address <span>*</span></label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+          <div class="form-pair">
+            <div class="form-row">
+              <label for="date">Shoot date</label>
+              <input id="date" name="date" type="date">
+            </div>
+            <div class="form-row">
+              <label for="service">What are we filming?</label>
+              <select id="service" name="service">
+                <option value="" selected disabled>Choose a service</option>
+                <option>Wedding or celebration</option>
+                <option>Event</option>
+                <option>Portrait</option>
+                <option>Creative project</option>
+                <option>Something else</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="details">Tell us a little more</label>
+            <textarea id="details" name="details" rows="3" placeholder="The idea, the feeling, the details..."></textarea>
+          </div>
+          <button class="button button-light" type="submit">Send booking request <span aria-hidden="true">↗</span></button>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="clothing" class="clothing-section section-wrap">
+      <div class="clothing-heading">
+        <div>
+          <p class="eyebrow">03 — The clothing label</p>
+          <h2>Wear the <span>dream.</span></h2>
+        </div>
+        <p class="coming-soon">A new chapter is on its way.</p>
+      </div>
+      <div class="clothing-grid" aria-label="Clothing collection slots">
+        <div class="clothing-card" aria-hidden="true"></div>
+        <div class="clothing-card" aria-hidden="true"></div>
+        <div class="clothing-card" aria-hidden="true"></div>
+        <div class="clothing-card" aria-hidden="true"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="#" class="footer-brand"><img src="assets/logo.jpg" alt="032 Dreamers"></a>
+    <p>For the ones who dream out loud.</p>
+    <span>© 032 DREAMERS 2026</span>
+    <a href="#top" class="back-top" aria-label="Back to top">↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
