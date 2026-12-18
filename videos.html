@@ -32,8 +32,17 @@
       <span class="video-count">SELECTED MUSIC VIDEOS — 07</span>
     </section>
 
+    <div class="video-filters section-wrap" role="group" aria-label="Filter videos by artist">
+      <button class="video-filter is-active" type="button" data-filter="all" aria-pressed="true">All videos</button>
+      <button class="video-filter" type="button" data-filter="trt" aria-pressed="false">TRT Gaza</button>
+      <button class="video-filter" type="button" data-filter="issacher" aria-pressed="false">Issacher Paulo</button>
+      <button class="video-filter" type="button" data-filter="ygee" aria-pressed="false">Ygee Trapper</button>
+      <button class="video-filter" type="button" data-filter="diggs" aria-pressed="false">4K Diggs</button>
+      <p class="video-results" id="video-results" aria-live="polite">Showing 7 videos</p>
+    </div>
+
     <section class="video-gallery section-wrap" aria-label="Selected music videos">
-      <a class="video-card" href="https://www.youtube.com/watch?v=72To40Y9hTs" target="_blank" rel="noopener noreferrer">
+      <a class="video-card" data-artist="trt" href="https://www.youtube.com/watch?v=72To40Y9hTs" target="_blank" rel="noopener noreferrer">
         <div class="video-thumb">
           <img src="https://i.ytimg.com/vi/72To40Y9hTs/hqdefault.jpg" alt="" loading="lazy">
           <span class="play-icon" aria-hidden="true">▶</span>
@@ -45,7 +54,7 @@
         </div>
       </a>
 
-      <a class="video-card" href="https://www.youtube.com/watch?v=1xiUljRLaEk" target="_blank" rel="noopener noreferrer">
+      <a class="video-card" data-artist="trt" href="https://www.youtube.com/watch?v=1xiUljRLaEk" target="_blank" rel="noopener noreferrer">
         <div class="video-thumb">
           <img src="https://i.ytimg.com/vi/1xiUljRLaEk/hqdefault.jpg" alt="" loading="lazy">
           <span class="play-icon" aria-hidden="true">▶</span>
@@ -57,7 +66,7 @@
         </div>
       </a>
 
-      <a class="video-card" href="https://www.youtube.com/watch?v=46FXlwsX5OI" target="_blank" rel="noopener noreferrer">
+      <a class="video-card" data-artist="trt" href="https://www.youtube.com/watch?v=46FXlwsX5OI" target="_blank" rel="noopener noreferrer">
         <div class="video-thumb">
           <img src="https://i.ytimg.com/vi/46FXlwsX5OI/hqdefault.jpg" alt="" loading="lazy">
           <span class="play-icon" aria-hidden="true">▶</span>
@@ -69,7 +78,7 @@
         </div>
       </a>
 
-      <a class="video-card" href="https://www.youtube.com/watch?v=KwPDi9dGMpk" target="_blank" rel="noopener noreferrer">
+      <a class="video-card" data-artist="issacher" href="https://www.youtube.com/watch?v=KwPDi9dGMpk" target="_blank" rel="noopener noreferrer">
         <div class="video-thumb">
           <img src="https://i.ytimg.com/vi/KwPDi9dGMpk/hqdefault.jpg" alt="" loading="lazy">
           <span class="play-icon" aria-hidden="true">▶</span>
@@ -81,7 +90,7 @@
         </div>
       </a>
 
-      <a class="video-card" href="https://www.youtube.com/watch?v=gbio0Bz8AZM" target="_blank" rel="noopener noreferrer">
+      <a class="video-card" data-artist="issacher" href="https://www.youtube.com/watch?v=gbio0Bz8AZM" target="_blank" rel="noopener noreferrer">
         <div class="video-thumb">
           <img src="https://i.ytimg.com/vi/gbio0Bz8AZM/hqdefault.jpg" alt="" loading="lazy">
           <span class="play-icon" aria-hidden="true">▶</span>
@@ -93,7 +102,7 @@
         </div>
       </a>
 
-      <a class="video-card" href="https://www.youtube.com/watch?v=TnGJ1oNpM_g" target="_blank" rel="noopener noreferrer">
+      <a class="video-card" data-artist="ygee" href="https://www.youtube.com/watch?v=TnGJ1oNpM_g" target="_blank" rel="noopener noreferrer">
         <div class="video-thumb">
           <img src="https://i.ytimg.com/vi/TnGJ1oNpM_g/hqdefault.jpg" alt="" loading="lazy">
           <span class="play-icon" aria-hidden="true">▶</span>
@@ -105,7 +114,7 @@
         </div>
       </a>
 
-      <a class="video-card" href="https://www.youtube.com/watch?v=FoTdjWR91f4" target="_blank" rel="noopener noreferrer">
+      <a class="video-card" data-artist="diggs" href="https://www.youtube.com/watch?v=FoTdjWR91f4" target="_blank" rel="noopener noreferrer">
         <div class="video-thumb">
           <img src="https://i.ytimg.com/vi/FoTdjWR91f4/hqdefault.jpg" alt="" loading="lazy">
           <span class="play-icon" aria-hidden="true">▶</span>
@@ -144,5 +153,6 @@
     <span>© 032 DREAMERS 2026</span>
     <a href="#top" class="back-top" aria-label="Back to top">↑</a>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>

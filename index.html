@@ -71,10 +71,18 @@
         <a class="circle-link" href="#booking" aria-label="Book a videographer">↘</a>
       </div>
       <div class="service-list">
-        <div><span>01</span><h3>Weddings &amp; celebrations</h3><span class="service-arrow">↗</span></div>
-        <div><span>02</span><h3>Events &amp; live moments</h3><span class="service-arrow">↗</span></div>
-        <div><span>03</span><h3>Portraits &amp; personal stories</h3><span class="service-arrow">↗</span></div>
-        <div><span>04</span><h3>Creative projects</h3><span class="service-arrow">↗</span></div>
+        <button class="service-option" type="button" data-service="Wedding or celebration" aria-controls="booking">
+          <span>01</span><h3>Weddings &amp; celebrations</h3><span class="service-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="service-option" type="button" data-service="Event" aria-controls="booking">
+          <span>02</span><h3>Events &amp; live moments</h3><span class="service-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="service-option" type="button" data-service="Portrait" aria-controls="booking">
+          <span>03</span><h3>Portraits &amp; personal stories</h3><span class="service-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="service-option" type="button" data-service="Creative project" aria-controls="booking">
+          <span>04</span><h3>Creative projects</h3><span class="service-arrow" aria-hidden="true">↗</span>
+        </button>
       </div>
       <a class="portfolio-link" href="videos.html">Watch selected music videos <span aria-hidden="true">↗</span></a>
     </section>
@@ -118,6 +126,7 @@
                 <option>Creative project</option>
                 <option>Something else</option>
               </select>
+              <p id="service-feedback" class="service-feedback" aria-live="polite"></p>
             </div>
           </div>
           <div class="form-row">
