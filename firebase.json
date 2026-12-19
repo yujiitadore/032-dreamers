@@ -1,0 +1,18 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      ".git/**",
+      ".wrangler/**",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/videos",
+        "destination": "/videos.html"
+      }
+    ]
+  }
+}
