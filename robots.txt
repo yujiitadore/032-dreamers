@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dreamers-032.web.app/sitemap.xml
+Sitemap: https://dreamers-032.web.app/sitemap.txt
