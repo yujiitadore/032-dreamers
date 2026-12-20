@@ -8,12 +8,16 @@ if (bookingForm && formMessage) {
     event.preventDefault();
     const formData = new FormData(bookingForm);
     const value = (field) => String(formData.get(field) ?? '').trim();
+    const service = value('service');
+    const greeting = service === 'Studio session with DC'
+      ? "Hi Maltino, I'd like to book a studio session with DC."
+      : "Hi Maltino, I'd like to book a videographer.";
     const message = [
-      "Hi Maltino, I'd like to book a videographer.",
+      greeting,
       `Name: ${value('name')}`,
       `Email: ${value('email')}`,
-      value('date') && `Shoot date: ${value('date')}`,
-      value('service') && `Service: ${value('service')}`,
+      value('date') && `Preferred date: ${value('date')}`,
+      service && `Service: ${service}`,
       value('details') && `Details: ${value('details')}`,
     ].filter(Boolean).join('\n');
     const whatsappUrl = `https://wa.me/254711765508?text=${encodeURIComponent(message)}`;
